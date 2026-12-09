@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Run artefacts
+nids_mmpp.log
+*.log
+sent.csv
+nids_bursts.csv
+*.csv
+
+# Course material (keep the repository self-contained)
+Chapter4_*.pdf
+TP2_*.pdf
+photo_*.jpg
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
