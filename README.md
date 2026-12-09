@@ -40,6 +40,7 @@ max queue delay   : 200 ms (= 40 ms x 5 time-scale)
 nids-mmpp-buffer-sim/
 ├── nids_mmpp.py          # the IDS: capture -> K-packet buffer -> service thread -> stats
 ├── scapy_traffic.py      # the generator: scapy packets on the chapter's 90/10 schedule
+├── requirements.txt      # the only dependency: scapy
 ├── README.md
 └── .gitignore
 ```
@@ -122,7 +123,7 @@ relative to the burst duration, and therefore the loss fraction unchanged.
 ## Requirements
 
 * Python 3.11 or newer
-* `scapy` (`pip install scapy`)
+* `scapy` (`pip install -r requirements.txt`)
 * Npcap (Windows) or libpcap (Linux/macOS) — **only** for the live mode; the
   synthetic mode and the self-test need nothing but Python.
 
@@ -131,9 +132,9 @@ relative to the burst duration, and therefore the loss fraction unchanged.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-user>/nids-mmpp-buffer-sim.git
+git clone https://github.com/ramymoze/nids-mmpp-buffer-sim.git
 cd nids-mmpp-buffer-sim
-python -m pip install scapy
+python -m pip install -r requirements.txt
 ```
 
 ### 1. Offline reference — the page-24 table

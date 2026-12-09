@@ -1,0 +1,14 @@
+# Runtime dependencies -- TP2 NIDS / MMPP buffer-loss lab
+#
+# Only scapy is needed (plus the standard library):
+#   * nids_mmpp.py        -- scapy for the capture path (--source udp)
+#   * scapy_traffic.py    -- scapy to build the packets
+#
+# Npcap is NOT a pip package. On Windows install it separately (with
+# "Support loopback traffic") to run the live capture:
+#   https://npcap.com/
+#
+# Python 3.11+ is required (high-resolution timers are used for the
+# service thread); tested with Python 3.12.6 and scapy 2.6.1.
+
+scapy>=2.5.0,<3.0.0
